@@ -1,4 +1,4 @@
-1. 
+
 # DDD编码实践
 
 springboot+ddd分层示例工程
